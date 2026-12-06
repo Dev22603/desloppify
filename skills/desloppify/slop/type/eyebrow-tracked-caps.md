@@ -11,7 +11,7 @@ min: 3
 sources: hallmark Floor 9, gates 54 and 67 · impeccable craft-floor (hard ban) · design-taste-frontend copy-lint eyebrows
 ---
 **Tell:** A tiny uppercase, letter-spaced label ("FEATURES", "HOW IT WORKS", "TRUSTED BY") above every section heading. It is the single most repeated scaffold in generated pages.
-**Fix:** Delete it. If the label carried information, make the plain label the heading itself ("Pricing"), in sentence case, untracked.
+**Fix:** Delete it. If the label carried the section's name, fold it into a heading that says what the section holds ("What it costs", not "Pricing" over "Plans for every team"), in sentence case, untracked.
 
 ### Slop
 ```html
@@ -36,5 +36,5 @@ sources: hallmark Floor 9, gates 54 and 67 · impeccable craft-floor (hard ban) 
   h2 + p { margin: 0; color: #55524a; font: 16px/1.5 system-ui; }
 </style>
 <h2>What the scheduler does</h2><p>Books rooms, sends the agenda, moves the meeting when someone is ill.</p>
-<h2>Pricing</h2><p>4 euros per person a month, billed yearly.</p>
+<h2>What it costs</h2><p>4 euros per person a month, billed yearly.</p>
 ```

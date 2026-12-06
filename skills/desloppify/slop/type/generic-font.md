@@ -10,7 +10,7 @@ detect:
 sources: hallmark gate 1 · design-taste-frontend layout-v4 (banned faces) · impeccable overused-font · frontend-design
 ---
 **Tell:** Inter, Poppins, Montserrat, Space Grotesk or Plus Jakarta as the display and body face is the scaffold's default, not a decision; the page reads like every other starter.
-**Fix:** Choose a display face from the subject's world (its era, signage, print, material) plus a quiet body face; two families at most, declared once as tokens and self-hosted.
+**Fix:** Choose a display face from the subject's world (its era, signage, print, material) plus a quiet body face; two families at most, declared once as tokens, and self-hosted where the project allows.
 
 ### Slop
 ```html

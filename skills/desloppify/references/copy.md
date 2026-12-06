@@ -32,8 +32,9 @@ claim is removed and the gap is listed in the report.
 - **Headline:** names the category and the buyer, or the place, in about seven words. Example:
   "Bike repairs in Shoreditch, same day", not "Ride further, worry less."
 - **One hard fact on the first screen:** a price, a time, a place, a count.
-- **Headings name things.** They use nouns and sentence case. No "Why us", no "Features" as a label
-  above a slogan.
+- **Headings name things.** They use nouns and sentence case and say what the section holds ("What
+  it automates", "Plans and prices"). A bare category word ("Features", "Why us", "Solutions") is a
+  label, not a heading.
 - **Buttons are a verb plus an object:**
   - use "Book a table", "Start a 14-day trial" or "Read the setup guide";
   - not "Get started", "Learn more", "Submit" or "Explore".
