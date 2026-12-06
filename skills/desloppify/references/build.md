@@ -88,7 +88,7 @@ Never fall back on hero, logos, three features, 01-02-03, testimonials, three ti
 - **Show, do not describe:**
   - real screenshots of the real product (capture them when it runs);
   - the client's photos;
-  - otherwise marked slots with fixed dimensions and alt text that the client's files replace.
+  - otherwise marked slots that the client's files replace (defined in repair.md, "A marked slot").
   
   Never a fake window, a div dashboard, a stock illustration pack or a random placeholder service.
 - **Page invariants:**

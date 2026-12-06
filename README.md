@@ -44,7 +44,7 @@ rendered beside its fix.
 
 ## The library
 
-`skills/desloppify/slop/<category>/<id>.md`, 70 patterns at the start:
+`skills/desloppify/slop/<category>/<id>.md`, 71 patterns at the start:
 
 | Category | Examples |
 |---|---|
@@ -55,7 +55,7 @@ rendered beside its fix.
 | motion | fade-up everywhere, `transition: all`, bounce easing, marquees, typewriter headlines, no reduced motion |
 | imagery | placeholder images and avatars, illustration packs, div-drawn dashboards |
 | copy | AI vocabulary, stock phrases, "it's not X, it's Y", "No X. No Y. Just Z.", CTA reassurance chains, generic buttons |
-| craft | `outline: none`, `overflow-x: hidden`, clickable divs, unstyled browser defaults |
+| craft | `outline: none`, no focus style, `overflow-x: hidden`, clickable divs, unstyled browser defaults |
 
 Severities: **fail** never ships, **warn** needs a reason to stay, **judge** has no regex and is
 checked by eye on screenshots.

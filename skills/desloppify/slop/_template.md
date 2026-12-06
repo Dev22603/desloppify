@@ -20,6 +20,12 @@ sources: where the pattern was seen, or which skill documents it
      This block MUST trigger the detect regexes at least `min` times. -->
 ```
 
+### Also catches
+```text
+Optional. One realistic line for each detect regex the Slop block does not exercise
+(the Tailwind form, the JSX form, another phrasing). Delete this block if Slop covers every regex.
+```
+
 ### Fix
 ```html
 <!-- The same content done right. This block must NOT trigger the pattern. -->
@@ -33,5 +39,6 @@ Rules for adding a pattern
 - Tailwind class order varies: match with lookaheads, e.g.
   'class(Name)?=["''](?=[^"'']*\brounded-full\b)(?=[^"'']*\btext-xs\b)'
 - Prefer html blocks so the gallery renders them; jsx and css blocks show as code.
+- Every detect regex must match the Slop block or a line in "Also catches"; --self-test enforces it.
 - Then run: node scripts/scan.mjs --self-test && node scripts/scan.mjs --gallery
 -->

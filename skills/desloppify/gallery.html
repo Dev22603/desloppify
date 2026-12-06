@@ -45,8 +45,8 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 <body>
 <main class="wrap">
   <h1>desloppify slop library</h1>
-  <p class="lede">70 patterns that make a site read as generated, each shown as it usually ships and as it should. Add one with <code>/desloppify add</code>, then regenerate this page with <code>node scripts/scan.mjs --gallery</code>.</p>
-  <nav aria-label="Categories"><a href="#color">color (7)</a><a href="#type">type (8)</a><a href="#components">components (19)</a><a href="#layout">layout (6)</a><a href="#motion">motion (10)</a><a href="#imagery">imagery (4)</a><a href="#copy">copy (12)</a><a href="#craft">craft (4)</a></nav>
+  <p class="lede">71 patterns that make a site read as generated, each shown as it usually ships and as it should. Add one with <code>/desloppify add</code>, then regenerate this page with <code>node scripts/scan.mjs --gallery</code>.</p>
+  <nav aria-label="Categories"><a href="#color">color (7)</a><a href="#type">type (8)</a><a href="#components">components (19)</a><a href="#layout">layout (6)</a><a href="#motion">motion (10)</a><a href="#imagery">imagery (4)</a><a href="#copy">copy (12)</a><a href="#craft">craft (5)</a></nav>
   
   <section id="color">
     <h2>color</h2>
@@ -95,6 +95,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
   &lt;p&gt;Email, chat and WhatsApp threads land in the same queue, sorted by customer.&lt;/p&gt;
 &lt;/section&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;div class=&quot;absolute -z-10 h-72 w-72 rounded-full bg-sky-400 blur-[120px]&quot;&gt;&lt;/div&gt;</code></pre></details>
     </article>
     <article id="gradient-text">
       <h3>Gradient text</h3>
@@ -132,6 +133,8 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 &lt;h1&gt;Builds that finish before your coffee&lt;/h1&gt;
 &lt;p&gt;Incremental caching cuts a cold build from 9 minutes to 70 seconds on our own monorepo.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;span class=&quot;bg-gradient-to-r from-orange-400 to-pink-500 bg-clip-text text-transparent&quot;&gt;faster&lt;/span&gt;
+.title { -webkit-text-fill-color: transparent; }</code></pre></details>
     </article>
     <article id="purple-gradient">
       <h3>Purple-to-blue (or pink) gradient</h3>
@@ -187,6 +190,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
   &lt;a href=&quot;#&quot;&gt;Connect a repository&lt;/a&gt;
 &lt;/section&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="glassmorphism">
       <h3>Glassmorphism everywhere</h3>
@@ -234,6 +238,8 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 &lt;div class=&quot;item&quot;&gt;Edits from both laptops merge without a conflict prompt&lt;/div&gt;
 &lt;div class=&quot;item&quot;&gt;Weekly hours per client, exported as CSV&lt;/div&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;nav class=&quot;sticky top-0 backdrop-blur-md&quot;&gt;
+&lt;div class=&quot;bg-white/10 border border-white/20 rounded-2xl&quot;&gt;</code></pre></details>
     </article>
     <article id="glow-shadow">
       <h3>Neon glow shadows</h3>
@@ -271,6 +277,9 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 &lt;/style&gt;
 &lt;button class=&quot;btn&quot;&gt;Reserve a seat&lt;/button&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>h1 { text-shadow: 0 0 24px #22d3ee; }
+&lt;button class=&quot;shadow-lg shadow-cyan-500/50&quot;&gt;Join&lt;/button&gt;
+&lt;img class=&quot;drop-shadow-[0_0_30px_rgba(168,85,247,0.6)]&quot; alt=&quot;&quot;&gt;</code></pre></details>
     </article>
     <article id="indigo-default-accent">
       <h3>Framework-default indigo or violet accent</h3>
@@ -310,6 +319,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 &lt;/style&gt;
 &lt;a class=&quot;btn&quot; href=&quot;#&quot;&gt;Book a table&lt;/a&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="neon-on-dark-default">
       <h3>Dark page with one neon accent, by default</h3>
@@ -347,6 +357,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 &lt;h1&gt;Swim lessons in Leith, booked in two taps&lt;/h1&gt;
 &lt;p&gt;Term starts 12 January. Classes of six, ages 4 to 11.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      
     </article>
   </section>
   <section id="type">
@@ -378,6 +389,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 &lt;h3&gt;&lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.75&quot;&gt;&lt;path d=&quot;M4 12h16M12 4v16&quot;/&gt;&lt;/svg&gt;Branch previews on every push&lt;/h3&gt;
 &lt;h3&gt;&lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.75&quot;&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;8&quot;/&gt;&lt;/svg&gt;Secrets never leave your VPC&lt;/h3&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="accent-word-in-headline">
       <h3>One coloured or italic word in the headline</h3>
@@ -415,12 +427,13 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 &lt;h1&gt;Agents that close your stale tickets&lt;/h1&gt;
 &lt;p&gt;They read the thread, test the fix, and ask before merging.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="eyebrow-tracked-caps">
       <h3>Eyebrow labels in tracked capitals</h3>
       <p class="meta"><code>eyebrow-tracked-caps</code> <span class="sev warn">warn</span></p>
       <p>A tiny uppercase, letter-spaced label (&quot;FEATURES&quot;, &quot;HOW IT WORKS&quot;, &quot;TRUSTED BY&quot;) above every section heading. It is the single most repeated scaffold in generated pages.</p>
-      <p><strong>Fix:</strong> Delete it. If the label carried information, make the plain label the heading itself (&quot;Pricing&quot;), in sentence case, untracked.</p>
+      <p><strong>Fix:</strong> Delete it. If the label carried the section's name, fold it into a heading that says what the section holds (&quot;What it costs&quot;, not &quot;Pricing&quot; over &quot;Plans for every team&quot;), in sentence case, untracked.</p>
       <div class="pair">
       <figure class="pane slop">
         <figcaption>Slop</figcaption>
@@ -446,20 +459,21 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
   h2 + p { margin: 0; color: #55524a; font: 16px/1.5 system-ui; }
 &lt;/style&gt;
 &lt;h2&gt;What the scheduler does&lt;/h2&gt;&lt;p&gt;Books rooms, sends the agenda, moves the meeting when someone is ill.&lt;/p&gt;
-&lt;h2&gt;Pricing&lt;/h2&gt;&lt;p&gt;4 euros per person a month, billed yearly.&lt;/p&gt;"></iframe>
+&lt;h2&gt;What it costs&lt;/h2&gt;&lt;p&gt;4 euros per person a month, billed yearly.&lt;/p&gt;"></iframe>
         <details><summary>Code</summary><pre><code>&lt;style&gt;
   h2 { font: 700 28px/1.2 system-ui; margin: 24px 0 6px; }
   h2 + p { margin: 0; color: #55524a; font: 16px/1.5 system-ui; }
 &lt;/style&gt;
 &lt;h2&gt;What the scheduler does&lt;/h2&gt;&lt;p&gt;Books rooms, sends the agenda, moves the meeting when someone is ill.&lt;/p&gt;
-&lt;h2&gt;Pricing&lt;/h2&gt;&lt;p&gt;4 euros per person a month, billed yearly.&lt;/p&gt;</code></pre></details>
+&lt;h2&gt;What it costs&lt;/h2&gt;&lt;p&gt;4 euros per person a month, billed yearly.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;p class=&quot;text-xs font-semibold uppercase tracking-widest text-indigo-600&quot;&gt;Features&lt;/p&gt;</code></pre></details>
     </article>
     <article id="generic-font">
       <h3>Reflex typeface (Inter, Poppins and friends)</h3>
       <p class="meta"><code>generic-font</code> <span class="sev warn">warn</span></p>
       <p>Inter, Poppins, Montserrat, Space Grotesk or Plus Jakarta as the display and body face is the scaffold's default, not a decision; the page reads like every other starter.</p>
-      <p><strong>Fix:</strong> Choose a display face from the subject's world (its era, signage, print, material) plus a quiet body face; two families at most, declared once as tokens and self-hosted.</p>
+      <p><strong>Fix:</strong> Choose a display face from the subject's world (its era, signage, print, material) plus a quiet body face; two families at most, declared once as tokens, and self-hosted where the project allows.</p>
       <div class="pair">
       <figure class="pane slop">
         <figcaption>Slop</figcaption>
@@ -497,6 +511,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 &lt;h1&gt;Night trains from Vienna to the coast&lt;/h1&gt;
 &lt;p&gt;Sleeper cabins for two, from 89 euros.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;</code></pre></details>
     </article>
     <article id="glued-arrow">
       <h3>Arrow glued to link text</h3>
@@ -522,6 +537,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 &lt;a href=&quot;#&quot;&gt;Read the setup guide&lt;/a&gt;
 &lt;a href=&quot;#&quot;&gt;See the API reference&lt;/a&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="italic-serif-display">
       <h3>Oversized italic serif hero</h3>
@@ -555,6 +571,8 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 &lt;h1&gt;A bindery for short-run books&lt;/h1&gt;
 &lt;p&gt;Last month we sewed 300 copies of &lt;cite&gt;Tide Tables&lt;/cite&gt; for the harbour museum.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;h1 class=&quot;font-serif italic text-7xl&quot;&gt;Where ideas come to life&lt;/h1&gt;
+&lt;h1&gt;&lt;em&gt;Crafted with intention&lt;/em&gt;&lt;/h1&gt;</code></pre></details>
     </article>
     <article id="middot-meta">
       <h3>Middle-dot meta strings</h3>
@@ -576,6 +594,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
         <details><summary>Code</summary><pre><code>&lt;style&gt; p { font: 15px/1.5 system-ui; color: #4d4a43; } &lt;/style&gt;
 &lt;p&gt;Free and MIT licensed. Runs locally; nothing to sign up for.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>const meta = &quot;5 min read · AI · Design&quot;;</code></pre></details>
     </article>
     <article id="cream-serif-terracotta">
       <h3>The &quot;tasteful AI&quot; look (cream, serif, terracotta)</h3>
@@ -617,6 +636,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 &lt;h1&gt;Hand-thrown tableware, fired in Porto&lt;/h1&gt;
 &lt;a href=&quot;#&quot;&gt;See this month's glazes&lt;/a&gt;</code></pre></details>
       </figure></div>
+      
     </article>
   </section>
   <section id="components">
@@ -656,6 +676,7 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 6px
 &lt;nav&gt;&lt;a href=&quot;#&quot;&gt;Docs&lt;/a&gt;&lt;a href=&quot;#&quot;&gt;Changelog&lt;/a&gt;&lt;a href=&quot;#&quot;&gt;Pricing&lt;/a&gt;&lt;/nav&gt;
 &lt;h1&gt;Agents that close stale tickets&lt;/h1&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="effect-library-drop-ins">
       <h3>Drop-in effect components (Aceternity, Magic UI)</h3>
@@ -690,6 +711,7 @@ export function Hero() {
   );
 }</code></pre>
       </figure></div>
+      
     </article>
     <article id="fake-window-chrome">
       <h3>Fake macOS or browser window chrome</h3>
@@ -737,6 +759,8 @@ export function Hero() {
   &lt;img src=&quot;/screens/invoice-list.png&quot; alt=&quot;The invoice list, with two overdue invoices flagged&quot; width=&quot;1280&quot; height=&quot;800&quot;&gt;
 &lt;/figure&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;div class=&quot;traffic-lights&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;div class=&quot;browser-bar&quot;&gt;&lt;span class=&quot;url-bar&quot;&gt;app.example.com&lt;/span&gt;&lt;/div&gt;</code></pre></details>
     </article>
     <article id="floating-cards">
       <h3>Floating or bobbing cards</h3>
@@ -776,6 +800,7 @@ export function Hero() {
 &lt;/style&gt;
 &lt;a class=&quot;stat&quot; href=&quot;#&quot;&gt;Q3 report: revenue up 24% on Q2&lt;/a&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;div class=&quot;animate-float rounded-xl bg-white p-4&quot;&gt;+24% revenue&lt;/div&gt;</code></pre></details>
     </article>
     <article id="invented-metrics">
       <h3>Invented metrics and social proof</h3>
@@ -805,6 +830,9 @@ export function Hero() {
         <details><summary>Code</summary><pre><code>&lt;style&gt; p { font: 16px/1.5 system-ui; max-width: 560px; } &lt;/style&gt;
 &lt;p&gt;The harbour museum has run its ticket desk on it since March. &lt;a href=&quot;#&quot;&gt;Read their setup notes&lt;/a&gt;.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;p&gt;Trusted by 2,000+ companies worldwide&lt;/p&gt;
+&lt;p&gt;Teams ship 40% faster with Flowly&lt;/p&gt;
+&lt;span&gt;★★★★★ 4.9/5 from 1,200 reviews&lt;/span&gt;</code></pre></details>
     </article>
     <article id="placeholder-people">
       <h3>Placeholder people and companies</h3>
@@ -826,6 +854,8 @@ export function Hero() {
         <details><summary>Code</summary><pre><code>&lt;style&gt; p { font: 16px/1.5 system-ui; max-width: 560px; } &lt;/style&gt;
 &lt;p&gt;We are taking our first ten customers now. &lt;a href=&quot;#&quot;&gt;Write to us&lt;/a&gt; and we will set it up with you.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;cite&gt;John Doe, Product Manager&lt;/cite&gt;
+&lt;span&gt;Acme Inc.&lt;/span&gt;</code></pre></details>
     </article>
     <article id="side-tab-border">
       <h3>Coloured stripe down one side of a rounded box</h3>
@@ -855,6 +885,8 @@ export function Hero() {
 &lt;/style&gt;
 &lt;div class=&quot;note&quot;&gt;Connect a calendar first; bookings sync both ways.&lt;/div&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;div class=&quot;rounded-lg border-l-4 border-indigo-500 bg-slate-50 p-4&quot;&gt;Tip&lt;/div&gt;
+&lt;div style=&quot;border-left: 4px solid #7c3aed; border-radius: 12px&quot;&gt;Note&lt;/div&gt;</code></pre></details>
     </article>
     <article id="card-spam">
       <h3>Cards for everything</h3>
@@ -900,6 +932,8 @@ export function Hero() {
   &lt;dt&gt;Keys stay in your vault&lt;/dt&gt;&lt;dd&gt;We read them at runtime and never log them.&lt;/dd&gt;
 &lt;/dl&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;div class=&quot;rounded-2xl border bg-white p-6 shadow-sm&quot;&gt;Fast&lt;/div&gt;
+&lt;Card className=&quot;p-6&quot;&gt;&lt;CardHeader&gt;Secure&lt;/CardHeader&gt;&lt;/Card&gt;</code></pre></details>
     </article>
     <article id="generic-icons">
       <h3>Generic feature icons (Sparkles, Zap, Rocket)</h3>
@@ -926,6 +960,10 @@ const features = [
 // No icon for a claim like &quot;Secure&quot;: state the fact instead.
 // &quot;Runs in your AWS account; source code never leaves it.&quot;</code></pre>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;Sparkles className=&quot;h-6 w-6&quot; /&gt;
+&lt;i data-lucide=&quot;sparkles&quot;&gt;&lt;/i&gt;
+&lt;i class=&quot;fa-solid fa-rocket&quot;&gt;&lt;/i&gt;
+import { SparklesIcon, BoltIcon } from &quot;@heroicons/react/24/outline&quot;;</code></pre></details>
     </article>
     <article id="hard-offset-shadow">
       <h3>Hard offset &quot;neobrutalist&quot; shadow by reflex</h3>
@@ -947,6 +985,7 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;style&gt; .card { border: 1px solid #d6d2c7; box-shadow: 0 1px 2px rgb(20 20 20 / .1); padding: 16px; font: 600 16px system-ui; background: #fbfaf6; width: 220px; border-radius: 4px; } &lt;/style&gt;
 &lt;div class=&quot;card&quot;&gt;Open the sample project&lt;/div&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;div class=&quot;border-2 border-black shadow-[6px_6px_0_#000]&quot;&gt;Start&lt;/div&gt;</code></pre></details>
     </article>
     <article id="icon-tile">
       <h3>Icon in a tinted rounded square</h3>
@@ -996,6 +1035,7 @@ const features = [
   &lt;li&gt;&lt;svg aria-hidden=&quot;true&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.75&quot;&gt;&lt;path d=&quot;M5 12h14&quot;/&gt;&lt;/svg&gt;&lt;span&gt;&lt;strong&gt;Reminders on day 7 and 14.&lt;/strong&gt; Written in your own words.&lt;/span&gt;&lt;/li&gt;
 &lt;/ul&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;div class=&quot;flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100&quot;&gt;&lt;Zap /&gt;&lt;/div&gt;</code></pre></details>
     </article>
     <article id="logo-wall">
       <h3>&quot;Trusted by&quot; logo wall</h3>
@@ -1025,6 +1065,7 @@ const features = [
 &lt;blockquote&gt;&quot;We stopped chasing invoices by hand in the first week.&quot;
   &lt;cite&gt;Ines Duarte, owner, Duarte Ceramics, Porto&lt;/cite&gt;&lt;/blockquote&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;div class=&quot;flex gap-12 grayscale opacity-60&quot;&gt;{logos}&lt;/div&gt;</code></pre></details>
     </article>
     <article id="most-popular-tier">
       <h3>Three pricing cards with a &quot;Most popular&quot; middle</h3>
@@ -1078,6 +1119,7 @@ const features = [
   &lt;tr&gt;&lt;td&gt;Studio&lt;/td&gt;&lt;td&gt;40 euros a month&lt;/td&gt;&lt;td&gt;up to 8&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;#&quot;&gt;Start with Studio&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;
 &lt;/table&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;div class=&quot;pricing-card scale-105 border-2 border-violet-600&quot;&gt;Pro&lt;/div&gt;</code></pre></details>
     </article>
     <article id="pill-badge-spam">
       <h3>Pill badges everywhere</h3>
@@ -1117,6 +1159,7 @@ const features = [
 &lt;h3&gt;Smart scheduling&lt;/h3&gt;
 &lt;p&gt;Finds a slot all four people can make, including time zones, and holds the room.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;Badge variant=&quot;secondary&quot;&gt;New&lt;/Badge&gt;</code></pre></details>
     </article>
     <article id="status-dot">
       <h3>Decorative live or status dot</h3>
@@ -1146,6 +1189,7 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;style&gt; footer { font: 14px system-ui; display: flex; gap: 18px; } &lt;/style&gt;
 &lt;footer&gt;&lt;a href=&quot;https://status.example.com&quot;&gt;Status&lt;/a&gt;&lt;a href=&quot;#&quot;&gt;Docs&lt;/a&gt;&lt;a href=&quot;#&quot;&gt;Privacy&lt;/a&gt;&lt;/footer&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;span class=&quot;h-2 w-2 rounded-full bg-green-500 animate-ping&quot;&gt;&lt;/span&gt;</code></pre></details>
     </article>
     <article id="thin-border-wide-shadow">
       <h3>Hairline border plus a wide soft shadow</h3>
@@ -1175,6 +1219,7 @@ const features = [
 &lt;div class=&quot;c&quot;&gt;Solo: one seat&lt;/div&gt;
 &lt;div class=&quot;c&quot;&gt;Studio: up to eight seats&lt;/div&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="bento-default">
       <h3>Bento grid as the default feature section</h3>
@@ -1214,6 +1259,7 @@ const features = [
 &lt;figure&gt;&lt;img src=&quot;/screens/report.png&quot; alt=&quot;The weekly report, revenue split by client&quot; width=&quot;1600&quot; height=&quot;900&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;The weekly report splits revenue by client and flags anyone 30 days late.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="card-in-card">
       <h3>Card inside a card</h3>
@@ -1249,6 +1295,7 @@ const features = [
 &lt;/style&gt;
 &lt;div class=&quot;card&quot;&gt;&lt;h3&gt;Requests this month&lt;/h3&gt;&lt;p&gt;1,204&lt;/p&gt;&lt;/div&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="hero-metric-template">
       <h3>Hero built around a big number</h3>
@@ -1274,6 +1321,7 @@ const features = [
 &lt;h1&gt;Your invoices, chased for you&lt;/h1&gt;
 &lt;p&gt;It emails the late ones on day 7 and 14, in your words, and stops when they pay.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      
     </article>
   </section>
   <section id="layout">
@@ -1323,6 +1371,8 @@ const features = [
 &lt;/style&gt;
 &lt;section class=&quot;hero&quot;&gt;&lt;h1&gt;Floor plans drawn from a phone scan&lt;/h1&gt;&lt;/section&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>background-image: radial-gradient(circle, #d4d4d8 1px, transparent 1px);
+&lt;div class=&quot;bg-[linear-gradient(to_right,#80808012_1px,transparent_1px)] bg-[size:24px_24px]&quot;&gt;&lt;/div&gt;</code></pre></details>
     </article>
     <article id="numbered-steps">
       <h3>01 / 02 / 03 numbered steps</h3>
@@ -1354,6 +1404,8 @@ const features = [
   &lt;li&gt;Merge a pull request; the draft note appears in Slack within a minute.&lt;/li&gt;
 &lt;/ol&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>const steps = [{ step: &quot;01&quot;, title: &quot;Sign up&quot; }];
+&lt;span&gt;Step 1&lt;/span&gt;</code></pre></details>
     </article>
     <article id="vh-hero">
       <h3>Full-viewport hero sized in vh</h3>
@@ -1377,6 +1429,7 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;style&gt; .hero { min-height: min(60svh, 640px); padding: 64px 32px 48px; font-family: system-ui; background: #f1eee6; } h1 { margin: 0 0 8px; } &lt;/style&gt;
 &lt;section class=&quot;hero&quot;&gt;&lt;h1&gt;Bike repairs in Shoreditch, same day&lt;/h1&gt;&lt;p&gt;Drop it before 10, collect after 5.&lt;/p&gt;&lt;/section&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="centered-everything">
       <h3>Everything centred on one axis</h3>
@@ -1398,6 +1451,7 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;style&gt; section { font-family: system-ui; padding: 24px; max-width: 720px; } p { max-width: 52ch; margin: 0 0 16px; } &lt;/style&gt;
 &lt;section&gt;&lt;h1&gt;Payroll for restaurants with tipped staff&lt;/h1&gt;&lt;p&gt;Tips are split by hours worked and paid out with wages, taxed correctly.&lt;/p&gt;&lt;button&gt;See a sample payslip&lt;/button&gt;&lt;/section&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="generic-nav-footer">
       <h3>Generic nav and four-column footer</h3>
@@ -1423,6 +1477,7 @@ const features = [
 &lt;nav&gt;&lt;b&gt;Fernhill Bakery&lt;/b&gt;&lt;a href=&quot;#menu&quot;&gt;This week's bread&lt;/a&gt;&lt;a href=&quot;#cakes&quot;&gt;Cakes to order&lt;/a&gt;&lt;a href=&quot;#visit&quot;&gt;Visit&lt;/a&gt;&lt;/nav&gt;
 &lt;footer&gt;&lt;span&gt;Hart Street, Leith. Tuesday to Sunday, 7 to 3.&lt;/span&gt;&lt;a href=&quot;mailto:hello@fernhill.example&quot;&gt;hello@fernhill.example&lt;/a&gt;&lt;a href=&quot;#&quot;&gt;Privacy&lt;/a&gt;&lt;/footer&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="template-section-rhythm">
       <h3>The default landing-page section order</h3>
@@ -1458,6 +1513,7 @@ const features = [
   &lt;li&gt;This week's bread, with prices&lt;/li&gt;&lt;li&gt;Cakes to order, with lead times&lt;/li&gt;&lt;li&gt;The room and the street&lt;/li&gt;&lt;li&gt;Visit: map link, hours, phone&lt;/li&gt;
 &lt;/ol&gt;</code></pre></details>
       </figure></div>
+      
     </article>
   </section>
   <section id="motion">
@@ -1495,6 +1551,7 @@ const features = [
 &lt;/style&gt;
 &lt;div class=&quot;toast&quot; role=&quot;status&quot;&gt;Draft saved&lt;/div&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>gsap.to(&quot;.card&quot;, { y: 0, ease: &quot;back.out(1.7)&quot; });</code></pre></details>
     </article>
     <article id="transition-all">
       <h3>transition: all</h3>
@@ -1530,6 +1587,8 @@ const features = [
 &lt;/style&gt;
 &lt;button class=&quot;btn&quot;&gt;Save draft&lt;/button&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;button class=&quot;transition-all duration-300&quot;&gt;Save&lt;/button&gt;
+.card { transition-property: all; }</code></pre></details>
     </article>
     <article id="content-hidden-at-rest">
       <h3>Content hidden until a script reveals it</h3>
@@ -1567,6 +1626,7 @@ const features = [
 &lt;/style&gt;
 &lt;section class=&quot;reveal&quot;&gt;&lt;h2&gt;Pricing&lt;/h2&gt;&lt;/section&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>[data-aos] { opacity: 0; }</code></pre></details>
     </article>
     <article id="cursor-glow">
       <h3>Custom cursor, cursor glow or spotlight</h3>
@@ -1604,6 +1664,7 @@ const features = [
 &lt;/style&gt;
 &lt;a href=&quot;#&quot;&gt;Read the changelog&lt;/a&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="fade-up-everything">
       <h3>Fade-up-on-scroll on every section</h3>
@@ -1625,6 +1686,10 @@ const features = [
 {/* one entrance, on the hero only, and only when motion is allowed */}
 &lt;header className=&quot;hero motion-safe:animate-enter&quot;&gt;...&lt;/header&gt;</code></pre>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>AOS.init({ duration: 800 });
+&lt;div class=&quot;animate-fade-up&quot;&gt;
+.hero h1 { animation: fadeInUp .6s both; }
+const { ref, inView } = useInView({ triggerOnce: true });</code></pre></details>
     </article>
     <article id="hover-scale-everything">
       <h3>Every element scales or lifts on hover</h3>
@@ -1658,6 +1723,7 @@ const features = [
 &lt;/style&gt;
 &lt;a class=&quot;card&quot; href=&quot;#&quot;&gt;Read the Porto case study&lt;/a&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>.card:hover { transform: scale(1.05); }</code></pre></details>
     </article>
     <article id="infinite-marquee">
       <h3>Infinite logo or testimonial marquee</h3>
@@ -1685,6 +1751,9 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;style&gt; p { font: 16px/1.5 system-ui; } &lt;/style&gt;
 &lt;p&gt;Used every day at the Leith and Portobello branches of the city library.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;div class=&quot;flex animate-marquee gap-8&quot;&gt;{logos}&lt;/div&gt;
+&lt;Marquee pauseOnHover&gt;{logos}&lt;/Marquee&gt;
+&lt;marquee&gt;Now shipping worldwide&lt;/marquee&gt;</code></pre></details>
     </article>
     <article id="layout-prop-transition">
       <h3>Animating width, height, top or left</h3>
@@ -1718,6 +1787,7 @@ const features = [
 &lt;/style&gt;
 &lt;div class=&quot;track&quot;&gt;&lt;div class=&quot;bar&quot;&gt;&lt;/div&gt;&lt;/div&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>.panel { transition-property: width, height; }</code></pre></details>
     </article>
     <article id="no-reduced-motion">
       <h3>Animation with no reduced-motion fallback</h3>
@@ -1753,6 +1823,7 @@ const features = [
 &lt;/style&gt;
 &lt;div class=&quot;loader&quot; role=&quot;status&quot; aria-label=&quot;Loading&quot;&gt;&lt;/div&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;div class=&quot;animate-spin h-5 w-5 rounded-full border-2&quot;&gt;&lt;/div&gt;</code></pre></details>
     </article>
     <article id="typewriter-cursor">
       <h3>Typewriter headline with a blinking caret</h3>
@@ -1782,6 +1853,7 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;style&gt; h1 { font: 700 36px system-ui; margin: 0; } &lt;/style&gt;
 &lt;h1&gt;Error tracking for Phoenix and Elixir apps&lt;/h1&gt;</code></pre></details>
       </figure></div>
+      
     </article>
   </section>
   <section id="imagery">
@@ -1807,6 +1879,7 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;style&gt; cite { font: 14px system-ui; font-style: normal; } &lt;/style&gt;
 &lt;cite&gt;Ines Duarte, owner of Duarte Ceramics (quoted with permission, May 2026)&lt;/cite&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="placeholder-images">
       <h3>Placeholder image services</h3>
@@ -1830,6 +1903,7 @@ const features = [
 &lt;!-- slot: client supplies a photo of the shop counter, 1600x1200 --&gt;
 &lt;img src=&quot;/photos/counter.jpg&quot; alt=&quot;The bread counter at opening, Saturday morning&quot; width=&quot;1600&quot; height=&quot;1200&quot;&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="illustration-packs">
       <h3>Stock illustration packs and 3D blobs</h3>
@@ -1851,6 +1925,7 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;style&gt; img { width: 100%; max-width: 480px; aspect-ratio: 3 / 2; display: block; background: #e7e3da; } &lt;/style&gt;
 &lt;img src=&quot;/photos/workshop-bench.jpg&quot; alt=&quot;Two of the team re-wheeling a cargo bike at the bench&quot; width=&quot;1500&quot; height=&quot;1000&quot;&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;img src=&quot;/hero-3d-blob.png&quot; class=&quot;blob-shape&quot; alt=&quot;&quot;&gt;</code></pre></details>
     </article>
     <article id="div-dashboard-mockup">
       <h3>A &quot;dashboard&quot; drawn out of divs</h3>
@@ -1880,6 +1955,7 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;style&gt; img { width: 100%; max-width: 480px; aspect-ratio: 16 / 10; display: block; border: 1px solid #d6d2c8; background: #ebe7de; } &lt;/style&gt;
 &lt;img src=&quot;/screens/overdue-invoices.png&quot; alt=&quot;The invoices screen filtered to overdue, with the reminder schedule open&quot; width=&quot;1600&quot; height=&quot;1000&quot;&gt;</code></pre></details>
       </figure></div>
+      
     </article>
   </section>
   <section id="copy">
@@ -1909,6 +1985,11 @@ const features = [
 &lt;footer&gt;© 2026 Fernhill Bakery. &lt;a href=&quot;mailto:hello@fernhill.example&quot;&gt;hello@fernhill.example&lt;/a&gt;&lt;/footer&gt;
 &lt;p&gt;&lt;strong&gt;Next-morning delivery&lt;/strong&gt; inside the ring road.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;p&gt;[Insert testimonial here]&lt;/p&gt;
+&lt;p&gt;Certainly! Here is the updated hero section.&lt;/p&gt;
+&lt;!-- Here's the revised version of the pricing section --&gt;
+&lt;span&gt;Your Company Name&lt;/span&gt;
+&lt;p&gt;## Our mission&lt;/p&gt;</code></pre></details>
     </article>
     <article id="cta-reassurance-chain">
       <h3>Reassurance chain under the CTA</h3>
@@ -1936,6 +2017,13 @@ const features = [
 &lt;!-- on the pricing section only --&gt;
 &lt;p&gt;14 days without charge, then 12 euros a month. You can stop it from Settings at any time.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>No hidden fees.
+No commitment, no contracts.
+Get started in 2 minutes.
+Start your 14-day free trial
+Free plan available
+30-day money-back guarantee
+Free to start</code></pre></details>
     </article>
     <article id="slop-words">
       <h3>AI vocabulary</h3>
@@ -1957,6 +2045,7 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;h1&gt;Review pull requests without leaving Slack&lt;/h1&gt;
 &lt;p&gt;Approve, comment or request changes from the thread; GitHub updates within a second.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>Leverage AI to grow your audience.</code></pre></details>
     </article>
     <article id="stock-phrases">
       <h3>Stock marketing phrases</h3>
@@ -1978,6 +2067,30 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;h2&gt;Stock, orders and payouts for market traders&lt;/h2&gt;
 &lt;p&gt;Scan a barcode at the stall and the stock count drops on your web shop too.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>In today's fast-paced world, teams need more.
+Unlock the full potential of your data.
+Harness the power of automation.
+The future of design is here.
+Say goodbye to spreadsheets.
+Whether you're a freelancer or an agency,
+Look no further.
+Imagine a world without meetings.
+Ready to transform your business?
+Your one-stop shop for marketing.
+We've got you covered.
+The possibilities are endless.
+Insights at your fingertips.
+Payroll made simple.
+Built for teams who move fast.
+Transform the way you work.
+The CRM you deserve.
+Focus on what matters.
+Boost your productivity.
+Launch in just a few clicks.
+Collaborate like never before.
+The ultimate solution for creators.
+A game plan for success.
+Peace of mind for every payment.</code></pre></details>
     </article>
     <article id="capped-buzzwords">
       <h3>Stacked buzzwords</h3>
@@ -1997,6 +2110,7 @@ const features = [
         <iframe sandbox loading="lazy" title="Fix" srcdoc="&lt;p&gt;It imports a 40,000-row CSV in about six seconds and keeps every column you had.&lt;/p&gt;"></iframe>
         <details><summary>Code</summary><pre><code>&lt;p&gt;It imports a 40,000-row CSV in about six seconds and keeps every column you had.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="em-dash-tic">
       <h3>Em-dash tic</h3>
@@ -2018,6 +2132,8 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;h2&gt;Built for teams of two to twenty&lt;/h2&gt;
 &lt;p&gt;Most teams ship their first release in a week. The setup guide covers the rest.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>Fast – and secure.
+Fast -- and secure.</code></pre></details>
     </article>
     <article id="generic-cta">
       <h3>Generic button labels</h3>
@@ -2039,6 +2155,7 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;a href=&quot;#&quot;&gt;Book a table&lt;/a&gt; &lt;a href=&quot;#&quot;&gt;See this week's menu&lt;/a&gt;
 &lt;button&gt;Send my question&lt;/button&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="made-with-love">
       <h3>&quot;Made with ❤️&quot; footer sign-off</h3>
@@ -2056,6 +2173,7 @@ const features = [
         <iframe sandbox loading="lazy" title="Fix" srcdoc="&lt;footer&gt;© 2026 Fernhill Bakery Ltd, Hart Street, Leith&lt;/footer&gt;"></iframe>
         <details><summary>Code</summary><pre><code>&lt;footer&gt;© 2026 Fernhill Bakery Ltd, Hart Street, Leith&lt;/footer&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="negation-run">
       <h3>&quot;No X. No Y. Just Z.&quot; negation run</h3>
@@ -2073,6 +2191,8 @@ const features = [
         <iframe sandbox loading="lazy" title="Fix" srcdoc="&lt;p&gt;Install with one command. The defaults are written down in the README, and you can change any of them later.&lt;/p&gt;"></iframe>
         <details><summary>Code</summary><pre><code>&lt;p&gt;Install with one command. The defaults are written down in the README, and you can change any of them later.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>Zero setup, zero maintenance.
+All the power without the complexity.</code></pre></details>
     </article>
     <article id="not-x-but-y">
       <h3>&quot;It's not X, it's Y&quot; contrast frame</h3>
@@ -2094,6 +2214,9 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;h1&gt;A CRM that logs your calls for you&lt;/h1&gt;
 &lt;p&gt;It transcribes each call, files it under the right deal, and drafts the follow-up email.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>It's not just invoicing — it's your growth engine.
+This isn't a CRM. It's a growth engine.
+Spreadsheets? Think again.</code></pre></details>
     </article>
     <article id="triad-tagline">
       <h3>&quot;Fast. Simple. Secure.&quot; triad</h3>
@@ -2113,6 +2236,7 @@ const features = [
         <iframe sandbox loading="lazy" title="Fix" srcdoc="&lt;h2&gt;Deploys finish in about 40 seconds&lt;/h2&gt;"></iframe>
         <details><summary>Code</summary><pre><code>&lt;h2&gt;Deploys finish in about 40 seconds&lt;/h2&gt;</code></pre></details>
       </figure></div>
+      
     </article>
     <article id="second-gen-copy-tells">
       <h3>Second-generation copy tells (no regex catches them)</h3>
@@ -2136,6 +2260,7 @@ const features = [
         <details><summary>Code</summary><pre><code>&lt;h2&gt;Search that answers in under 100 ms&lt;/h2&gt;
 &lt;p&gt;Newsletters and receipts go to their own tab; replies from customers stay in the main list.&lt;/p&gt;</code></pre></details>
       </figure></div>
+      
     </article>
   </section>
   <section id="craft">
@@ -2173,6 +2298,7 @@ const features = [
 &lt;/style&gt;
 &lt;button&gt;Save draft&lt;/button&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;input class=&quot;outline-none border rounded-md&quot;&gt;</code></pre></details>
     </article>
     <article id="div-onclick-button">
       <h3>Clickable div instead of a button or link</h3>
@@ -2190,6 +2316,43 @@ const features = [
         <iframe sandbox loading="lazy" title="Fix" srcdoc="&lt;button type=&quot;button&quot; onclick=&quot;openSignup()&quot;&gt;Create an account&lt;/button&gt;"></iframe>
         <details><summary>Code</summary><pre><code>&lt;button type=&quot;button&quot; onclick=&quot;openSignup()&quot;&gt;Create an account&lt;/button&gt;</code></pre></details>
       </figure></div>
+      
+    </article>
+    <article id="missing-focus-visible">
+      <h3>No focus style anywhere</h3>
+      <p class="meta"><code>missing-focus-visible</code> <span class="sev warn">warn</span></p>
+      <p>The page styles its links and buttons but never says what focus looks like. The browser default may survive or may be erased by a reset, and generated pages almost never design it. Floor rule 10 asks for an instant, visible <code>:focus-visible</code> on every control.</p>
+      <p><strong>Fix:</strong> Add one focus style from the tokens and apply it to every control: <code>:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }</code>. Checked per file: when the focus styles live in another stylesheet, mark the line <code>desloppify-ignore</code> with where they are.</p>
+      <div class="pair">
+      <figure class="pane slop">
+        <figcaption>Slop</figcaption>
+        <iframe sandbox loading="lazy" title="Slop" srcdoc="&lt;style&gt;
+  a { color: #1f4d7a; }
+  button { padding: 8px 14px; border: 1px solid #333; background: #fff; }
+&lt;/style&gt;
+&lt;a href=&quot;#&quot;&gt;Read the guide&lt;/a&gt; &lt;button&gt;Save draft&lt;/button&gt;"></iframe>
+        <details><summary>Code</summary><pre><code>&lt;style&gt;
+  a { color: #1f4d7a; }
+  button { padding: 8px 14px; border: 1px solid #333; background: #fff; }
+&lt;/style&gt;
+&lt;a href=&quot;#&quot;&gt;Read the guide&lt;/a&gt; &lt;button&gt;Save draft&lt;/button&gt;</code></pre></details>
+      </figure>
+      <figure class="pane good">
+        <figcaption>Fix</figcaption>
+        <iframe sandbox loading="lazy" title="Fix" srcdoc="&lt;style&gt;
+  a { color: #1f4d7a; }
+  button { padding: 8px 14px; border: 1px solid #333; background: #fff; }
+  a:focus-visible, button:focus-visible { outline: 2px solid #1f4d7a; outline-offset: 2px; }
+&lt;/style&gt;
+&lt;a href=&quot;#&quot;&gt;Read the guide&lt;/a&gt; &lt;button&gt;Save draft&lt;/button&gt;"></iframe>
+        <details><summary>Code</summary><pre><code>&lt;style&gt;
+  a { color: #1f4d7a; }
+  button { padding: 8px 14px; border: 1px solid #333; background: #fff; }
+  a:focus-visible, button:focus-visible { outline: 2px solid #1f4d7a; outline-offset: 2px; }
+&lt;/style&gt;
+&lt;a href=&quot;#&quot;&gt;Read the guide&lt;/a&gt; &lt;button&gt;Save draft&lt;/button&gt;</code></pre></details>
+      </figure></div>
+      
     </article>
     <article id="overflow-x-hidden">
       <h3>overflow-x hidden and 100vw</h3>
@@ -2223,6 +2386,8 @@ const features = [
 &lt;/style&gt;
 &lt;div class=&quot;band&quot;&gt;Full-bleed band&lt;/div&gt;</code></pre></details>
       </figure></div>
+      <details><summary>Also catches</summary><pre><code>&lt;body class=&quot;overflow-x-hidden&quot;&gt;
+&lt;div class=&quot;w-screen bg-slate-900&quot;&gt;</code></pre></details>
     </article>
     <article id="unstyled-browser-defaults">
       <h3>Browser defaults left unstyled</h3>
@@ -2256,6 +2421,7 @@ const features = [
 &lt;h2&gt;“Fast” setup…&lt;/h2&gt;
 &lt;table&gt;&lt;tr&gt;&lt;td&gt;Solo&lt;/td&gt;&lt;td&gt;$9.11&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Studio&lt;/td&gt;&lt;td&gt;$118.40&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre></details>
       </figure></div>
+      
     </article>
   </section>
 </main>

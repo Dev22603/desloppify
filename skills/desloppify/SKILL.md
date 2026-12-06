@@ -60,9 +60,10 @@ These rules bind every mode and every output, even when nothing else here is rea
    `prefers-reduced-motion` state.
 10. Every interactive element is a real `<button>` or `<a href>` with an instant `:focus-visible` style.
 11. `overflow-x: clip` (never `hidden`) on `html` and `body`; never `100vw`.
-12. Type: two families at most, the display face not a framework default (Inter, Poppins, Roboto,
-    Montserrat, Space Grotesk, Plus Jakarta); body 16px or more; sentence case; each heading in one
-    weight and colour (no accent word, no lone italic word).
+12. Type: two families at most, the display face not a reflex default (the list is in
+    `slop/type/generic-font.md`: Inter, Poppins, Roboto, Montserrat, Space Grotesk, Plus Jakarta and
+    others); body 16px or more; sentence case; each heading in one weight and colour (no accent
+    word, no lone italic word).
 13. The hero is the headline, one sentence and one or two actions, all visible at 1280x800. It says
     what is sold and to whom, or where.
 14. Copy: no AI vocabulary or stock phrases, no "it's not X, it's Y", no "No X. No Y. Just Z.", no
@@ -133,8 +134,9 @@ Run each only if its file exists. They add coverage; they never replace the scan
   - Run it on built `.html` files only. It reads one `index.html` per folder and misreads jsx.
   - Never run taste's `gate.mjs` or `consistency.mjs`; they are tied to that skill's own kit.
 - **web-design-guidelines** (`.claude/skills/web-design-guidelines/references/command.md`): apply its
-  rules for the accessibility and interaction pass. Where it asks for Title Case, desloppify uses
-  sentence case.
+  rules for the accessibility and interaction pass. Two of its rules need care here:
+  - Where it asks for Title Case, desloppify uses sentence case.
+  - Its `overflow-x: hidden` advice is for containers only; `html` and `body` take `clip` (Floor 11).
 - **impeccable detector** (`.claude/skills/impeccable/scripts/impeccable detect --json <markup or url>`,
   `impeccable.cmd` on Windows): exit code 0 means clean, 2 means findings. When an Impeccable account
   is signed in, a full repo scan reports rule counts to that account, so ask the user once before the
@@ -150,7 +152,9 @@ Run each only if its file exists. They add coverage; they never replace the scan
 3. Write the **Slop** block, a self-contained snippet that shows the tell and triggers the regexes,
    and the **Fix** block, the same content done right.
 4. Write the regexes. Make them specific enough to stay quiet on normal code. Use `min` for "spam"
-   tells and `unless` for "missing X" tells. With no regex, the severity is `judge`.
+   tells and `unless` for "missing X" tells. With no regex, the severity is `judge`. Every regex
+   must match the Slop block or a line in the optional `### Also catches` block (the Tailwind or
+   JSX form, another phrasing).
 5. Run `node <skill>/scripts/scan.mjs --self-test` until it passes, then `--gallery`.
 6. If a real, clean project is at hand, scan it to check for false positives.
 7. Report the new id, what it catches, and any false positives you saw.
