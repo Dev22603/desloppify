@@ -14,7 +14,7 @@ tell the agent how to fix them or never write them.
 ## Install
 
 ```bash
-npx skills add <owner>/desloppify      # the skills CLI; picks up skills/desloppify
+npx skills add Dev22603/desloppify     # the skills CLI; picks up skills/desloppify
 ```
 
 Or copy `skills/desloppify` into your project's `.claude/skills/` (Claude Code) or your agent's
