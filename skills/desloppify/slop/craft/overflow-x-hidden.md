@@ -22,6 +22,12 @@ sources: hallmark Floor 4, gate 34
 <div class="band">Full-bleed band</div>
 ```
 
+### Also catches
+```text
+<body class="overflow-x-hidden">
+<div class="w-screen bg-slate-900">
+```
+
 ### Fix
 ```html
 <style>

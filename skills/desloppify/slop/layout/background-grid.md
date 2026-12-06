@@ -29,6 +29,12 @@ sources: reel sign 6 · impeccable codex-grid-background and repeating-stripes-g
 <section class="hero"><h1>Build without limits</h1></section>
 ```
 
+### Also catches
+```text
+background-image: radial-gradient(circle, #d4d4d8 1px, transparent 1px);
+<div class="bg-[linear-gradient(to_right,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+```
+
 ### Fix
 ```html
 <style>

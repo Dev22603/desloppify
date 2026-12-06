@@ -25,6 +25,12 @@ sources: reel sign 5 · hallmark gates 3, 4, F7 · impeccable craft-floor (ident
 </div>
 ```
 
+### Also catches
+```text
+<div class="rounded-2xl border bg-white p-6 shadow-sm">Fast</div>
+<Card className="p-6"><CardHeader>Secure</CardHeader></Card>
+```
+
 ### Fix
 ```html
 <style>

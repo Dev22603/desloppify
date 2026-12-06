@@ -19,6 +19,12 @@ sources: hallmark gate 19 (placeholder names) · design-taste-frontend copy-lint
 <blockquote>"This tool changed everything for our team!"<br><cite>Sarah Johnson, CEO at TechCorp</cite></blockquote>
 ```
 
+### Also catches
+```text
+<cite>John Doe, Product Manager</cite>
+<span>Acme Inc.</span>
+```
+
 ### Fix
 ```html
 <style> p { font: 16px/1.5 system-ui; max-width: 560px; } </style>

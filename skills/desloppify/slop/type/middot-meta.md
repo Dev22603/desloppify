@@ -18,6 +18,11 @@ sources: hallmark Floor 10, gate 63
 <p class="meta">Free · Open source · No signup required</p>
 ```
 
+### Also catches
+```text
+const meta = "5 min read · AI · Design";
+```
+
 ### Fix
 ```html
 <style> p { font: 15px/1.5 system-ui; color: #4d4a43; } </style>

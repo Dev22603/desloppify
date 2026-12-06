@@ -22,6 +22,11 @@ sources: hallmark Floor 10, gate 63 · impeccable pulsing-dot · design-taste-fr
 <p><span class="status-dot"></span> All systems operational</p>
 ```
 
+### Also catches
+```text
+<span class="h-2 w-2 rounded-full bg-green-500 animate-ping"></span>
+```
+
 ### Fix
 ```html
 <style> footer { font: 14px system-ui; display: flex; gap: 18px; } </style>

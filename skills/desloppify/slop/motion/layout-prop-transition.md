@@ -20,6 +20,11 @@ sources: hallmark Floor 2, gate 10a · impeccable animate and optimize reference
 <div class="bar"></div>
 ```
 
+### Also catches
+```text
+.panel { transition-property: width, height; }
+```
+
 ### Fix
 ```html
 <style>

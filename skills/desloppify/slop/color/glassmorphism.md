@@ -28,6 +28,12 @@ sources: hallmark gate 29 · impeccable craft-floor · design-taste-frontend car
 <div class="card">Smart analytics</div>
 ```
 
+### Also catches
+```text
+<nav class="sticky top-0 backdrop-blur-md">
+<div class="bg-white/10 border border-white/20 rounded-2xl">
+```
+
 ### Fix
 ```html
 <style>

@@ -5,7 +5,7 @@ category: type
 severity: warn
 detect:
   - 'font-family:\s*[''"]?(Inter|Poppins|Roboto|Open Sans|Montserrat|Space Grotesk|Plus Jakarta Sans|Lato|DM Sans|Outfit|Geist)\b'
-  - 'fonts\.googleapis\.com/css2?\?family=(Inter|Poppins|Roboto|Open\+Sans|Montserrat|Space\+Grotesk|Plus\+Jakarta\+Sans|DM\+Sans|Outfit)\b'
+  - 'fonts\.googleapis\.com/css2?\?family=(Inter|Poppins|Roboto|Open\+Sans|Montserrat|Space\+Grotesk|Plus\+Jakarta\+Sans|Lato|DM\+Sans|Outfit|Geist)\b'
   - 'import\s*\{\s*(Inter|Poppins|Roboto|Montserrat|Space_Grotesk|Plus_Jakarta_Sans|DM_Sans|Outfit|Geist)\b[^}]*\}\s*from\s*[''"]next/font'
 sources: hallmark gate 1 · design-taste-frontend layout-v4 (banned faces) · impeccable overused-font · frontend-design
 ---
@@ -21,6 +21,11 @@ sources: hallmark gate 1 · design-taste-frontend layout-v4 (banned faces) · im
 <!-- next.js: import { Inter } from 'next/font/google' -->
 <h1>Modern solutions for modern teams</h1>
 <p>Everything in one place.</p>
+```
+
+### Also catches
+```text
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
 ```
 
 ### Fix

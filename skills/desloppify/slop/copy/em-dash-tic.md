@@ -20,6 +20,12 @@ sources: copywriting ai-tells.md · design-taste-frontend copy-lint · hallmark 
 <p>Our platform — trusted by teams everywhere — helps you ship faster — without the stress.</p>
 ```
 
+### Also catches
+```text
+Fast – and secure.
+Fast -- and secure.
+```
+
 ### Fix
 ```html
 <h2>Built for teams of two to twenty</h2>

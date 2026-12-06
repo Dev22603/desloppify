@@ -26,6 +26,12 @@ sources: reel sign 3 · hallmark Floor 11, gate 47a · design-taste-frontend car
 <div class="body">Dashboard</div></div>
 ```
 
+### Also catches
+```text
+<div class="traffic-lights"><span></span><span></span><span></span></div>
+<div class="browser-bar"><span class="url-bar">app.example.com</span></div>
+```
+
 ### Fix
 ```html
 <style>

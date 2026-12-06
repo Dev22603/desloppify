@@ -22,6 +22,11 @@ sources: hallmark Floor 7, gate 27 · impeccable craft-floor · web-design-guide
 <div class="loader"></div>
 ```
 
+### Also catches
+```text
+<div class="animate-spin h-5 w-5 rounded-full border-2"></div>
+```
+
 ### Fix
 ```html
 <style>

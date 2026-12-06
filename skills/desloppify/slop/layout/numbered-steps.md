@@ -21,6 +21,12 @@ sources: impeccable craft-floor and numbered-section-labels · design-taste-fron
 <div class="s"><div class="n">03</div>Watch it grow</div>
 ```
 
+### Also catches
+```text
+const steps = [{ step: "01", title: "Sign up" }];
+<span>Step 1</span>
+```
+
 ### Fix
 ```html
 <style> ol { font: 16px/1.6 system-ui; max-width: 560px; padding-left: 20px; } </style>

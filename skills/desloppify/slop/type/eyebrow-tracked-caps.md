@@ -24,6 +24,11 @@ sources: hallmark Floor 9, gates 54 and 67 · impeccable craft-floor (hard ban) 
 <p class="eyebrow">Pricing</p><h2>Plans for every team</h2>
 ```
 
+### Also catches
+```text
+<p class="text-xs font-semibold uppercase tracking-widest text-indigo-600">Features</p>
+```
+
 ### Fix
 ```html
 <style>

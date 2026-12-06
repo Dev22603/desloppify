@@ -26,6 +26,11 @@ sources: reel sign 2 · hallmark gate F7 (pills on 5+ selectors) · impeccable h
 <span class="badge">Fast</span> <span class="badge">Secure</span>
 ```
 
+### Also catches
+```text
+<Badge variant="secondary">New</Badge>
+```
+
 ### Fix
 ```html
 <style>

@@ -17,6 +17,11 @@ sources: impeccable craft-floor and hard-offset-shadow
 <div class="card">Start building</div>
 ```
 
+### Also catches
+```text
+<div class="border-2 border-black shadow-[6px_6px_0_#000]">Start</div>
+```
+
 ### Fix
 ```html
 <style> .card { border: 1px solid #d6d2c7; box-shadow: 0 1px 2px rgb(20 20 20 / .1); padding: 16px; font: 600 16px system-ui; background: #fbfaf6; width: 220px; border-radius: 4px; } </style>

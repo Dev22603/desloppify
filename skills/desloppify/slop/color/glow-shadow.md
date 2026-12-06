@@ -23,6 +23,13 @@ sources: hallmark gate 29 · impeccable dark-glow and craft-floor
 <button class="btn">Join the waitlist</button>
 ```
 
+### Also catches
+```text
+h1 { text-shadow: 0 0 24px #22d3ee; }
+<button class="shadow-lg shadow-cyan-500/50">Join</button>
+<img class="drop-shadow-[0_0_30px_rgba(168,85,247,0.6)]" alt="">
+```
+
 ### Fix
 ```html
 <style>

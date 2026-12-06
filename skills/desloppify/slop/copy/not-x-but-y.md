@@ -4,13 +4,11 @@ name: '"It''s not X, it''s Y" contrast frame'
 category: copy
 severity: warn
 detect:
-  - '\b(it.s|this is|we.re|that.s) not (just |only |merely )?(a|an|about|another)\b[^.!?<]{1,60}[,;.]\s*(it.s|this is|we.re|it.s about)\b'
+  - '\b(it.s|this is|we.re|that.s) not (just |only |merely )?[^.!?<]{1,40}?(,|;|\.|—|–|\s-\s)\s*(it.s|this is|we.re|they.re)\b'
+  - '\b(it|this|that) (isn.t|is not) (just )?[^.!?<]{1,40}?(,|;|\.|—|–)\s*(it.s|this is|it is)\b'
   - '\bnot (just )?(a|an) [a-z ]{1,30}\.\s+(a|an) [a-z]+'
   - '\bless [a-z]+,\s+more [a-z]+'
-  - '\b(isn.t|aren.t) just\b'
-  - '\bnot just\b'
   - '\b[a-z]+\?\s+think again\b'
-min: 2
 files: html,htm,jsx,tsx,js,ts,mjs,vue,svelte,astro,md,mdx
 sources: copywriting ai-tells.md (banned outright) · design-taste-frontend copy-lint contrast frame · impeccable aphoristic-cadence
 ---
@@ -21,6 +19,13 @@ sources: copywriting ai-tells.md (banned outright) · design-taste-frontend copy
 ```html
 <h1>It's not just a CRM, it's your growth engine.</h1>
 <p>Not a tool. A teammate. Less busywork, more building.</p>
+```
+
+### Also catches
+```text
+It's not just invoicing — it's your growth engine.
+This isn't a CRM. It's a growth engine.
+Spreadsheets? Think again.
 ```
 
 ### Fix

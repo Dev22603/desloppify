@@ -21,6 +21,11 @@ sources: hallmark Floor 6, gate 26a · web-design-guidelines (outline-none witho
 <button>Save</button>
 ```
 
+### Also catches
+```text
+<input class="outline-none border rounded-md">
+```
+
 ### Fix
 ```html
 <style>
