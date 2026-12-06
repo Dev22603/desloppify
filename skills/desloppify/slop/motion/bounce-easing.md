@@ -23,6 +23,11 @@ sources: impeccable bounce-easing · hallmark gate 12 · design-taste-frontend m
 <div class="modal">Saved!</div><span class="arrow">↓</span>
 ```
 
+### Also catches
+```text
+gsap.to(".card", { y: 0, ease: "back.out(1.7)" });
+```
+
 ### Fix
 ```html
 <style>

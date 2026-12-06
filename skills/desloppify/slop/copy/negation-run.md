@@ -19,6 +19,12 @@ sources: copywriting ai-tells.md · design-taste-frontend copy-lint negation run
 <p>No setup. No config. No learning curve. Just results.</p>
 ```
 
+### Also catches
+```text
+Zero setup, zero maintenance.
+All the power without the complexity.
+```
+
 ### Fix
 ```html
 <p>Install with one command. The defaults are written down in the README, and you can change any of them later.</p>

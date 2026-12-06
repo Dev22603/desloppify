@@ -27,6 +27,11 @@ sources: design-taste-frontend copy-tells ("Most popular" on the middle plan) ·
 </div>
 ```
 
+### Also catches
+```text
+<div class="pricing-card scale-105 border-2 border-violet-600">Pro</div>
+```
+
 ### Fix
 ```html
 <style>

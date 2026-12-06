@@ -22,6 +22,13 @@ sources: hallmark gate 18 · impeccable marquee rule · design-taste-frontend mo
 <div class="track"><span>Stripe</span><span>Vercel</span><span>Linear</span><span>Notion</span><span>Stripe</span><span>Vercel</span></div>
 ```
 
+### Also catches
+```text
+<div class="flex animate-marquee gap-8">{logos}</div>
+<Marquee pauseOnHover>{logos}</Marquee>
+<marquee>Now shipping worldwide</marquee>
+```
+
 ### Fix
 ```html
 <style> p { font: 16px/1.5 system-ui; } </style>

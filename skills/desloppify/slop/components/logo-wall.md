@@ -21,6 +21,11 @@ sources: hallmark gate 46a · design-taste-frontend sections.md (no logo wall of
 <div class="logo-row logos"><span>Google</span><span>Stripe</span><span>Netflix</span><span>Airbnb</span></div>
 ```
 
+### Also catches
+```text
+<div class="flex gap-12 grayscale opacity-60">{logos}</div>
+```
+
 ### Fix
 ```html
 <style> blockquote { margin: 0; font: 20px/1.4 Georgia, serif; max-width: 560px; } cite { display: block; margin-top: 8px; font: 14px system-ui; font-style: normal; color: #55524a; } </style>

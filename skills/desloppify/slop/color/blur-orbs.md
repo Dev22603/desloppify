@@ -24,6 +24,11 @@ sources: hallmark gate 29 · impeccable radial-halo and radial-spotlight-glow
 <section class="hero"><div class="orb a"></div><div class="orb b"></div><h1>The AI workspace for teams</h1></section>
 ```
 
+### Also catches
+```text
+<div class="absolute -z-10 h-72 w-72 rounded-full bg-sky-400 blur-[120px]"></div>
+```
+
 ### Fix
 ```html
 <style>

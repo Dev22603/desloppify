@@ -21,6 +21,11 @@ sources: hallmark gate 11 · design-taste-frontend motion.md (2px lift on linked
 <span class="hover:-translate-y-2">Icon</span>
 ```
 
+### Also catches
+```text
+.card:hover { transform: scale(1.05); }
+```
+
 ### Fix
 ```html
 <style>

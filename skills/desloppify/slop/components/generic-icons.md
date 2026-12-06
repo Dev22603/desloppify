@@ -26,6 +26,14 @@ const features = [
 ];
 ```
 
+### Also catches
+```text
+<Sparkles className="h-6 w-6" />
+<i data-lucide="sparkles"></i>
+<i class="fa-solid fa-rocket"></i>
+import { SparklesIcon, BoltIcon } from "@heroicons/react/24/outline";
+```
+
 ### Fix
 ```jsx
 const integrations = [

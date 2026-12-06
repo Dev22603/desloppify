@@ -47,6 +47,7 @@ function parsePattern(file) {
   };
   p.slop = block('Slop');
   p.good = block('Fix');
+  p.also = block('Also catches'); // optional: one realistic line per regex the Slop example does not show
   p.res = p.detect.map(r => new RegExp(r, 'gi'));
   p.unlessRe = p.unless ? new RegExp(p.unless, 'i') : null;
   p.exts = p.files ? new Set(p.files.split(/[\s,]+/).filter(Boolean)) : null;
@@ -79,16 +80,18 @@ function findings(p, text, ext) {
   let count = 0;
   text.split('\n').forEach((line, i) => {
     if (line.includes('desloppify-ignore')) return;
-    let first = null, n = 0;
+    const shown = new Set();
+    let n = 0;
     for (const re of p.res) {
       const ms = [...line.matchAll(re)];
       if (!ms.length) continue;
       const empty = ms.filter(m => m[0] === '').length; // lookahead-only regexes match '' : count once per line
       n += ms.length - empty + (empty ? 1 : 0);
+      // every distinct term is shown, so a fix from the output misses nothing;
       // short or empty matches (lookaheads) show the line from where they matched instead
-      first ??= ms[0][0].trim().length >= 8 ? ms[0][0] : line.slice(ms[0].index, ms[0].index + 70);
+      for (const m of ms) shown.add((m[0].trim().length >= 8 ? m[0] : line.slice(m.index, m.index + 70)).trim().replace(/\s+/g, ' '));
     }
-    if (n) { count += n; out.push({ line: i + 1, match: first.trim().replace(/\s+/g, ' ').slice(0, 80) }); }
+    if (n) { count += n; out.push({ line: i + 1, match: [...shown].map(s => s.slice(0, 70)).join(' | ').slice(0, 160) }); }
   });
   return count >= p.min ? out : [];
 }
@@ -117,7 +120,8 @@ function collect(paths) {
 
 function scan(lib, paths, asJson) {
   const results = [];
-  for (const file of collect(paths)) {
+  const files = collect(paths);
+  for (const file of files) {
     const text = readFileSync(file, 'utf8');
     const ext = extname(file).slice(1).toLowerCase();
     for (const p of lib) {
@@ -129,8 +133,9 @@ function scan(lib, paths, asJson) {
   const fail = results.filter(r => r.severity === 'fail').length;
   const warn = results.length - fail;
   const judge = lib.filter(p => p.severity === 'judge').length;
+  const flagged = new Set(results.map(r => r.file)).size;
   if (asJson) {
-    console.log(JSON.stringify({ summary: { fail, warn, files: new Set(results.map(r => r.file)).size, judgeOnly: judge }, findings: results }, null, 2));
+    console.log(JSON.stringify({ summary: { fail, warn, scanned: files.length, flagged, judgeOnly: judge }, findings: results }, null, 2));
   } else {
     let current = null;
     results.sort((a, b) => a.file.localeCompare(b.file) || a.line - b.line);
@@ -138,7 +143,7 @@ function scan(lib, paths, asJson) {
       if (r.file !== current) { console.log(`\n${r.file}`); current = r.file; }
       console.log(`  ${String(r.line).padStart(5)}  ${r.severity.toUpperCase().padEnd(4)}  ${r.id.padEnd(28)} ${r.match}`);
     }
-    console.log(`\ndesloppify: ${fail} FAIL, ${warn} WARN in ${new Set(results.map(r => r.file)).size} files. ${judge} judge-only patterns need eyes: run --list.`);
+    console.log(`\ndesloppify: ${files.length} files scanned, ${flagged} with findings: ${fail} FAIL, ${warn} WARN. ${judge} judge-only patterns need eyes: run --list.`);
   }
   process.exitCode = fail ? 1 : 0;
 }
@@ -173,6 +178,11 @@ function selfTest(lib, loadErrors) {
     if (!p.res.length) continue;
     const loose = { ...p, exts: null }; // the example blocks are tested whatever their language
     if (!findings(loose, p.slop.code).length) e(`Slop block does not trigger its own detect (min ${p.min})`);
+    // every regex must earn its place: one that neither Slop nor "Also catches" exercises is untested
+    const examples = p.slop.code + '\n' + (p.also ? p.also.code : '');
+    p.detect.forEach((src, i) => {
+      if (!findings({ ...loose, res: [p.res[i]], min: 1 }, examples).length) e(`detect regex ${i + 1} matches neither Slop nor "Also catches": ${src.slice(0, 60)}`);
+    });
     const bad = findings(loose, p.good.code);
     if (bad.length) e(`Fix block triggers detect at line ${bad[0].line}: ${bad[0].match}`);
   }
@@ -209,6 +219,7 @@ function gallery(lib) {
       <p>${md(p.tell)}</p>
       <p><strong>Fix:</strong> ${md(p.fixText)}</p>
       <div class="pair">${pane('Slop', 'slop', p.slop)}${pane('Fix', 'good', p.good)}</div>
+      ${p.also ? `<details><summary>Also catches</summary><pre><code>${esc(p.also.code)}</code></pre></details>` : ''}
     </article>`).join('')}
   </section>`).join('');
 

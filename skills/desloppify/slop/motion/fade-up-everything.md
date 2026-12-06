@@ -24,6 +24,14 @@ sources: impeccable craft-floor (same entrance everywhere) Â· hallmark gate 62 Â
 <section data-aos="fade-up" data-aos-delay="200">...</section>
 ```
 
+### Also catches
+```text
+AOS.init({ duration: 800 });
+<div class="animate-fade-up">
+.hero h1 { animation: fadeInUp .6s both; }
+const { ref, inView } = useInView({ triggerOnce: true });
+```
+
 ### Fix
 ```jsx
 <h2>What it does</h2>

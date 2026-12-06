@@ -22,6 +22,11 @@ sources: impeccable content-hidden-at-rest · hallmark Floor 7, gate 62
 <section class="reveal"><h2>Pricing</h2></section>
 ```
 
+### Also catches
+```text
+[data-aos] { opacity: 0; }
+```
+
 ### Fix
 ```html
 <style>

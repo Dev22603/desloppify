@@ -45,6 +45,34 @@ sources: reel sign 7 · design-taste-frontend copy-lint stock phrases · copywri
 <p>Built for modern teams. Join thousands of happy customers and take your workflow to the next level.</p>
 ```
 
+### Also catches
+```text
+In today's fast-paced world, teams need more.
+Unlock the full potential of your data.
+Harness the power of automation.
+The future of design is here.
+Say goodbye to spreadsheets.
+Whether you're a freelancer or an agency,
+Look no further.
+Imagine a world without meetings.
+Ready to transform your business?
+Your one-stop shop for marketing.
+We've got you covered.
+The possibilities are endless.
+Insights at your fingertips.
+Payroll made simple.
+Built for teams who move fast.
+Transform the way you work.
+The CRM you deserve.
+Focus on what matters.
+Boost your productivity.
+Launch in just a few clicks.
+Collaborate like never before.
+The ultimate solution for creators.
+A game plan for success.
+Peace of mind for every payment.
+```
+
 ### Fix
 ```html
 <h2>Stock, orders and payouts for market traders</h2>

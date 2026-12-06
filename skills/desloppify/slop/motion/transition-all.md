@@ -21,6 +21,12 @@ sources: hallmark Floor 2, gate 10a · web-design-guidelines (never transition: 
 <button class="btn">Save</button>
 ```
 
+### Also catches
+```text
+<button class="transition-all duration-300">Save</button>
+.card { transition-property: all; }
+```
+
 ### Fix
 ```html
 <style>

@@ -27,6 +27,15 @@ sources: design-taste-frontend copy-lint residue · hallmark gate 19 · impeccab
 <p>**Fast delivery** on every order.</p>
 ```
 
+### Also catches
+```text
+<p>[Insert testimonial here]</p>
+<p>Certainly! Here is the updated hero section.</p>
+<!-- Here's the revised version of the pricing section -->
+<span>Your Company Name</span>
+<p>## Our mission</p>
+```
+
 ### Fix
 ```html
 <p>Bread from 7am, cakes to order with two days' notice.</p>

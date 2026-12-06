@@ -28,6 +28,17 @@ sources: reel sign 7 (over-honest pricing under the Get Started button) · copyw
 <p class="fine">No credit card required · Cancel anytime · Free forever</p>
 ```
 
+### Also catches
+```text
+No hidden fees.
+No commitment, no contracts.
+Get started in 2 minutes.
+Start your 14-day free trial
+Free plan available
+30-day money-back guarantee
+Free to start
+```
+
 ### Fix
 ```html
 <style> p { font: 15px/1.5 system-ui; } a { font: 600 15px system-ui; } </style>

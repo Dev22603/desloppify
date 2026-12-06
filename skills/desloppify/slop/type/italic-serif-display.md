@@ -20,6 +20,12 @@ sources: impeccable italic-serif-display rule · hallmark gate 65 (the named loo
 <h1>Where ideas come to life</h1>
 ```
 
+### Also catches
+```text
+<h1 class="font-serif italic text-7xl">Where ideas come to life</h1>
+<h1><em>Crafted with intention</em></h1>
+```
+
 ### Fix
 ```html
 <style>

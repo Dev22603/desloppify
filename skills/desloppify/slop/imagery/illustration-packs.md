@@ -17,6 +17,11 @@ sources: hallmark imagery.md (packs and stock, gate 80) · impeccable shape-asse
 <lottie-player src="https://assets.lottiefiles.com/rocket.json" loop autoplay></lottie-player>
 ```
 
+### Also catches
+```text
+<img src="/hero-3d-blob.png" class="blob-shape" alt="">
+```
+
 ### Fix
 ```html
 <style> img { width: 100%; max-width: 480px; aspect-ratio: 3 / 2; display: block; background: #e7e3da; } </style>

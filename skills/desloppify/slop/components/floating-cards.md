@@ -24,6 +24,11 @@ sources: reel sign 5 · hallmark gate 12 · design-taste-frontend cards.md (floa
 <div class="stat">+24% revenue</div>
 ```
 
+### Also catches
+```text
+<div class="animate-float rounded-xl bg-white p-4">+24% revenue</div>
+```
+
 ### Fix
 ```html
 <style>

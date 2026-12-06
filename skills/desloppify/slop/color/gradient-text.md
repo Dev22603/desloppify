@@ -22,6 +22,12 @@ sources: hallmark gate 2b · impeccable craft-floor and gradient-text rule · de
 <h1>Build <span class="shine">10x faster</span> today</h1>
 ```
 
+### Also catches
+```text
+<span class="bg-gradient-to-r from-orange-400 to-pink-500 bg-clip-text text-transparent">faster</span>
+.title { -webkit-text-fill-color: transparent; }
+```
+
 ### Fix
 ```html
 <style>

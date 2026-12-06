@@ -26,6 +26,11 @@ sources: hallmark gate 3 · impeccable icon-tile-stack · design-taste-frontend 
 </div>
 ```
 
+### Also catches
+```text
+<div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-100"><Zap /></div>
+```
+
 ### Fix
 ```html
 <style>

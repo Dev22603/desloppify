@@ -20,6 +20,12 @@ sources: impeccable craft-floor and side-tab / border-accent-on-rounded · hallm
 <div class="callout">Tip: connect your calendar to get started.</div>
 ```
 
+### Also catches
+```text
+<div class="rounded-lg border-l-4 border-indigo-500 bg-slate-50 p-4">Tip</div>
+<div style="border-left: 4px solid #7c3aed; border-radius: 12px">Note</div>
+```
+
 ### Fix
 ```html
 <style>

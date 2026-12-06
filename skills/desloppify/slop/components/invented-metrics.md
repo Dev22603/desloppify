@@ -4,7 +4,7 @@ name: Invented metrics and social proof
 category: components
 severity: fail
 detect:
-  - '\b\d{1,3}(,\d{3})*(\.\d+)?\s*[km]?\+\s*(happy |active |satisfied |paying )?(users|customers|teams|developers|companies|businesses|creators|downloads|clients|members|installs|brands|startups)\b'
+  - '\b\d{1,3}(,\d{3})*(\.\d+)?\s*[km]?\+(\s|<[^>]+>)*(happy |active |satisfied |paying )?(users|customers|teams|developers|companies|businesses|creators|downloads|clients|members|installs|brands|startups)\b'
   - '\b\d+(\.\d+)?\s*[x×]\s+(faster|more|better|cheaper|quicker|productivity|roi|growth)\b'
   - '\b99\.9+\s*%'
   - '\btrusted by\s+(over\s+|more than\s+)?\d'
@@ -23,6 +23,13 @@ sources: hallmark Floor 8, gate 46a · design-taste-frontend copy-lint (stat str
   <div>99.9%<small>uptime</small></div>
   <div>10x faster<small>than legacy tools</small></div>
 </div>
+```
+
+### Also catches
+```text
+<p>Trusted by 2,000+ companies worldwide</p>
+<p>Teams ship 40% faster with Flowly</p>
+<span>★★★★★ 4.9/5 from 1,200 reviews</span>
 ```
 
 ### Fix
